@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/devcontainers/spec/main/schemas/devContainer.schema.json",
   "name": "mise-devcontainer-archlinux-${localWorkspaceFolderBasename}",
-  "image": "ghcr.io/mkvlrn/mise-devcontainer-archlinux:current@sha256:d079a98d8f52049daf27020ed76dff9795de6b1fa29f432150040c5cd7bad337",
+  "image": "ghcr.io/mkvlrn/mise-devcontainer-archlinux:current@sha256:8cfdbe85251f4f5131958d509a5bbb71f524dec59dfceb417d040ba13bfcc318",
   "containerUser": "root",
   "remoteUser": "dev",
   "privileged": true,
